@@ -15,7 +15,7 @@
         "url": "https://github.com/JackKuo-tw/shudu.git"
     },
     "dependencies": {
-        "opencc": "^1.1.2"
+        "opencc": "^1.4.2"
     },
     "jshintConfig": {
         "esversion": 6
